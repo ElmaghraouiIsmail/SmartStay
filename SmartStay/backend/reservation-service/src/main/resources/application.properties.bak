@@ -1,0 +1,23 @@
+spring.application.name=reservation-service
+server.port=8082
+
+spring.datasource.url=jdbc:postgresql://localhost:5433/smartstay_reservations
+spring.datasource.username=smartstay
+spring.datasource.password=SmartStay_Dev2026
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.open-in-view=false
+
+room.service.url=http://localhost:8081
+server.error.include-message=always
+notification.service.url=http://localhost:8083
+
+# RabbitMQ configuration
+spring.rabbitmq.host=localhost
+spring.rabbitmq.port=5672
+spring.rabbitmq.username=smartstay
+spring.rabbitmq.password=${SMARTSTAY_RABBITMQ_PASSWORD}
+spring.rabbitmq.connection-timeout=5s

@@ -1,0 +1,17 @@
+﻿spring.application.name=api-gateway
+server.port=8080
+
+# Room Service
+spring.cloud.gateway.server.webmvc.routes[0].id=room-service
+spring.cloud.gateway.server.webmvc.routes[0].uri=http://localhost:8081
+spring.cloud.gateway.server.webmvc.routes[0].predicates[0]=Path=/api/rooms/**
+
+# Reservation Service
+spring.cloud.gateway.server.webmvc.routes[1].id=reservation-service
+spring.cloud.gateway.server.webmvc.routes[1].uri=http://localhost:8082
+spring.cloud.gateway.server.webmvc.routes[1].predicates[0]=Path=/api/reservations/**
+
+# Notification Service
+spring.cloud.gateway.server.webmvc.routes[2].id=notification-service
+spring.cloud.gateway.server.webmvc.routes[2].uri=http://localhost:8083
+spring.cloud.gateway.server.webmvc.routes[2].predicates[0]=Path=/api/notifications/**

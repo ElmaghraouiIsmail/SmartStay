@@ -1,0 +1,9 @@
+package com.smartstay.reservationservice.messaging;
+
+public record ReservationNotificationMessage(
+        Long reservationId,
+        String guestEmail,
+        String message,
+        String type
+) {
+}

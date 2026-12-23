@@ -1,0 +1,54 @@
+package com.smartstay.reservationservice.service;
+
+import com.smartstay.reservationservice.dto.CreateNotificationRequest;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.stereotype.Component;
+import org.springframework.transaction.event.TransactionPhase;
+import org.springframework.transaction.event.TransactionalEventListener;
+import org.springframework.web.client.RestClient;
+import org.springframework.web.client.RestClientException;
+
+@Component
+public class ReservationNotificationListener {
+
+    private static final Logger logger =
+            LoggerFactory.getLogger(ReservationNotificationListener.class);
+
+    private final RestClient notificationRestClient;
+
+    public ReservationNotificationListener(
+            @Qualifier("notificationRestClient") RestClient notificationRestClient) {
+        this.notificationRestClient = notificationRestClient;
+    }
+
+    @TransactionalEventListener(phase = TransactionPhase.AFTER_COMMIT)
+    public void handleReservationNotification(ReservationNotificationEvent event) {
+
+        CreateNotificationRequest request = new CreateNotificationRequest(
+                event.reservationId(),
+                event.guestEmail(),
+                event.message(),
+                event.type()
+        );
+
+        try {
+            notificationRestClient.post()
+                    .uri("/api/notifications")
+                    .body(request)
+                    .retrieve()
+                    .toBodilessEntity();
+
+            logger.info("Notification sent for reservation {}", event.reservationId());
+
+        } catch (RestClientException exception) {
+            logger.warn(
+                    "Could not send notification for reservation {}. "
+                            + "The reservation remains saved.",
+                    event.reservationId(),
+                    exception
+            );
+        }
+    }
+}

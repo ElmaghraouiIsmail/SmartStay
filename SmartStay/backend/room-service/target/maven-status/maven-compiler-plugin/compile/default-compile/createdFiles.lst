@@ -1,0 +1,4 @@
+com\smartstay\roomservice\repository\RoomRepository.class
+com\smartstay\roomservice\entity\Room.class
+com\smartstay\roomservice\controller\RoomController.class
+com\smartstay\roomservice\RoomServiceApplication.class

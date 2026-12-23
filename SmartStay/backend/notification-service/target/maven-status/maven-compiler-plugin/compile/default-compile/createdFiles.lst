@@ -1,0 +1,10 @@
+com\smartstay\notificationservice\messaging\ReservationNotificationConsumer.class
+com\smartstay\notificationservice\repository\NotificationRepository.class
+com\smartstay\messaging\ReservationNotificationMessage.class
+com\smartstay\notificationservice\config\RabbitMQConsumerConfig.class
+com\smartstay\notificationservice\service\NotificationService.class
+com\smartstay\notificationservice\controller\NotificationController.class
+com\smartstay\notificationservice\dto\CreateNotificationRequest.class
+com\smartstay\notificationservice\entity\Notification.class
+com\smartstay\notificationservice\NotificationServiceApplication.class
+com\smartstay\notificationservice\entity\NotificationType.class

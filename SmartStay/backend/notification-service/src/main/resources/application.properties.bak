@@ -1,0 +1,14 @@
+spring.application.name=notification-service
+server.port=8083
+
+spring.datasource.url=jdbc:postgresql://localhost:5433/smartstay_notifications
+spring.datasource.username=smartstay
+spring.datasource.password=SmartStay_Dev2026
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.open-in-view=false
+
+server.error.include-message=always

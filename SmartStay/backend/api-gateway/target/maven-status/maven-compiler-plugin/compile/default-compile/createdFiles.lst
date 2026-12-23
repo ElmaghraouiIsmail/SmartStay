@@ -1,0 +1,3 @@
+com\smartstay\gateway\GatewaySecurityConfig.class
+com\smartstay\gateway\ApiGatewayApplication.class
+com\smartstay\gateway\GatewayCorsConfig.class

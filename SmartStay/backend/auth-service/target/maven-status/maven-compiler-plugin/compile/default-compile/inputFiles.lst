@@ -1,0 +1,17 @@
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\AuthServiceApplication.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\config\AdminBootstrap.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\config\AuthSecurityConfig.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\config\JwtConfig.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\config\PasswordConfig.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\controller\AuthController.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\dto\AuthResponse.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\dto\LoginRequest.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\dto\RegisterRequest.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\dto\UserResponse.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\entity\Role.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\entity\User.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\repository\UserRepository.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\service\AuthUserDetailsService.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\service\JwtTokenService.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\service\LoginService.java
+C:\Users\douae\Desktop\SmartStay\backend\auth-service\src\main\java\com\smartstay\authservice\service\RegistrationService.java
